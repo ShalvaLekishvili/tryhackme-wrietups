@@ -1,0 +1,27 @@
+{
+  "completed_rooms": 1184,
+  "rooms_processed": 1184,
+  "questions": 8021,
+  "submitted_answers": 6414,
+  "correct_answers": 6414,
+  "no_answer_needed": 1573,
+  "collector_errors": 0,
+  "rooms_with_task_data": 699,
+  "rooms_without_task_data": 485,
+  "answer_required_questions": 6448,
+  "missing_required_submissions": 34,
+  "recovery_rate_of_available_required_questions": 99.47,
+  "difficulty": {
+    "easy": 551,
+    "hard": 106,
+    "info": 33,
+    "insane": 8,
+    "medium": 486
+  },
+  "type": {
+    "challenge": 508,
+    "walkthrough": 676
+  },
+  "zero_submission_answer_required_rooms": 6,
+  "partially_missing_submission_rooms": 2
+}
